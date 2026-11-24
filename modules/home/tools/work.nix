@@ -25,6 +25,7 @@
 
       vault
       openstackclient
+      kubectl-arda
     ];
 
     home.sessionVariables = {
