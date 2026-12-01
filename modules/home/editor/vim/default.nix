@@ -2,8 +2,6 @@
   config,
   lib,
   pkgs,
-  system,
-  mcphub-nvim,
   ...
 }:
 
@@ -16,7 +14,6 @@ let
       buildGrammar = pkgs.tree-sitter.buildGrammar;
     };
     nvim-treesitter-asciidoc = { };
-    mcphub = mcphub-nvim.packages."${system}".default;
   };
 in
 {
@@ -58,8 +55,6 @@ in
       luajitPackages.tree-sitter-cli
       asciidoctor-with-extensions
 
-      unstable.claude-code
-      unstable.claude-agent-acp
       unstable.kulala-core
     ];
 
