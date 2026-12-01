@@ -2,11 +2,21 @@
   config,
   pkgs,
   secrets,
+  work,
   ...
 }:
 
 {
-  imports = [ "${secrets}/work.nix" ];
+  imports = [
+    "${secrets}/work.nix"
+    work.darwinModules.claravpn
+  ];
+
+  nixpkgs.overlays = [
+    work.overlays.default
+  ];
+
+  services.claravpn.enable = true;
 
   users.users."${config.my.user.name}" = {
     name = config.my.user.name;
@@ -26,7 +36,7 @@
   # services.nix-daemon.enable = true;
 
   nix.settings.trusted-users = [ "@staff" ];
- 
+
   system.primaryUser = config.my.user.name;
 
   # Used for backwards compatibility, please read the changelog before changing.

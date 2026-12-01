@@ -17,8 +17,6 @@ let
   };
 in
 {
-  imports = [ ./mcp.nix ];
-
   options.my.editor.vim = {
     enable = lib.mkEnableOption "vim";
   };
@@ -100,11 +98,6 @@ in
           render-markdown-nvim
           wrapping-nvim
           git-link
-
-          pkgs.unstable.vimPlugins.codecompanion-nvim
-          pkgs.unstable.vimPlugins.codecompanion-spinner-nvim
-          pkgs.unstable.vimPlugins.codecompanion-history-nvim
-          pkgs.unstable.vimPlugins.mcphub-nvim
 
           trouble-nvim
           lualine-nvim

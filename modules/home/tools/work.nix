@@ -2,6 +2,7 @@
   config,
   lib,
   pkgs,
+  work,
   ...
 }:
 
@@ -12,21 +13,24 @@
 
   config = lib.mkIf config.my.tools.work.enable {
     my.tools.kubernetes.enable = true;
-    home.packages = with pkgs; [
-      # bootstrap
-      # ansible-run
-      ansible
-      terraform
+    home.packages =
+      with pkgs;
+      [
+        ansible
+        terraform
 
-      (azure-cli.override { withImmutableConfig = false; })
-      (google-cloud-sdk.withExtraComponents [ google-cloud-sdk.components.gke-gcloud-auth-plugin ])
-      awscli2
-      aws-adfs
+        (azure-cli.override { withImmutableConfig = false; })
+        (google-cloud-sdk.withExtraComponents [ google-cloud-sdk.components.gke-gcloud-auth-plugin ])
+        awscli2
+        aws-adfs
 
-      vault
-      openstackclient
-      kubectl-arda
-    ];
+        vault
+        openstackclient
+      ]
+      ++ (with work.packages.${pkgs.system}; [
+        # bootstrap
+        # ansible-run
+      ]);
 
     home.sessionVariables = {
       VAULT_ADDR = "https://vault.de.clara.net";

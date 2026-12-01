@@ -68,6 +68,11 @@
       url = "github:can1357/oh-my-pi";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    work = {
+      url = "git+ssh://git@git.eu.clara.net:/de-iat/nix.git";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =

@@ -2,6 +2,7 @@
   config,
   lib,
   pkgs,
+  work,
   ...
 }:
 
@@ -36,16 +37,16 @@ in
       jsonnet-bundler
       jsonnet
 
-      kubectl-ssh
-      kubectl-netshoot
-      kubectl-rancher
-
       konstraint
       kube-review
       argocd
-
-      (callPackage ../../../pkgs/kubectx { })
-    ];
+    ] ++ (with work.packages.${pkgs.system}; [
+      kubectx
+      kubectl-ssh
+      kubectl-netshoot
+      kubectl-rancher
+      kubectl-arda
+    ]);
 
     programs.fish.interactiveShellInit = ''
       set --global --export KUBECONFIG "$HOME/.kube/config:$(find ~/.kube/configs -type f | paste -sd ':' - )"
