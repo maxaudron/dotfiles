@@ -1,6 +1,4 @@
 {
-  kintree,
-  system,
   pkgs,
   ...
 }:
@@ -31,10 +29,10 @@
       opencode.enable = true;
       darktable.enable = true;
       weechat.enable = true;
+      inventree.enable = true;
     };
   };
 
-  # home.packages = [ kintree.packages.${system}.default ];
   home.packages = with pkgs; [
     rallynavigator
     inkscape

@@ -26,6 +26,7 @@
 
       discord
       unstable.teamspeak6-client
+      filezilla
     ];
 
     my.progs = {

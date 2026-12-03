@@ -8,6 +8,7 @@ with lib;
     ./mc
     ./obs
     ./weechat
+    ./inventree
 
     ./darktable.nix
     ./pass.nix
