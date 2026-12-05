@@ -165,11 +165,11 @@ in
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "prusa-slicer-3";
-  version = "3.0.0-alpha13";
+  version = "3.0.0-alpha15";
   src = fetchFromGitHub {
     owner = "prusa3d";
     repo = "PrusaSlicer";
-    hash = "sha256-otpxpgO05uAqCbW93IocMQ1hePUFjuUDRfEYovDvTmo=";
+    hash = "sha256-P+eFQvKQF5iZmFoQ2w05H88vlhzsu5QfMGDK31RvFDc=";
     rev = "version_${finalAttrs.version}";
   };
 
