@@ -13,7 +13,7 @@ in
         comment = "Hyprland compositor managed by UWSM";
         binPath = "${cfg.wayland.windowManager.hyprland.package}/bin/start-hyprland";
       };
-      
+
       sway = lib.mkIf cfg.my.desktop.sway.enable {
         prettyName = "sway";
         comment = "sway compositor managed by UWSM";

@@ -9,6 +9,7 @@
     desktop = {
       enable = true;
       sway.enable = true;
+      umbriel.enable = true;
     };
 
     music = {

@@ -5,15 +5,16 @@
   ...
 }:
 
+let
+  machineConfig = ./specifics/${machineName}.nix;
+in
 {
   imports = [
     ./keybinds.nix
     ./input.nix
     ./theme.nix
-
-    # (./specifics + "/${sysconfig.networking.hostName}.nix")
-    (./specifics/${machineName}.nix)
-  ];
+  ]
+  ++ lib.optional (builtins.pathExists machineConfig) machineConfig;
 
   options.my.desktop.sway = {
     enable = lib.mkEnableOption "sway";

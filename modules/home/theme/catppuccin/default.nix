@@ -29,6 +29,24 @@ in
         };
 
         programs.noctalia.settings.colorSchemes.predefinedScheme = "Catppuccin";
+        programs.umbriel.settings.colors = {
+          background = "#181825FF";
+          text_primary = "#cdd6f4FF";
+          text_muted = "#bac2deFF";
+          accent_primary = "#fab387FF";
+          accent_secondary = "#cba6f7FF";
+          warning = "#eba0acFF";
+          error = "#f38ba8FF";
+          insert_hint = "#fab38780";
+          backdrop = "#11111bFF";
+          shadow = "#11111b7F";
+
+          border = {
+            focused = "#fab387FF";
+            unfocused = "#181825FF";
+            outer = "#181825FF";
+          };
+        };
 
         programs.fish.interactiveShellInit = ''
           set --global hydro_color_pwd 'cba6f7'

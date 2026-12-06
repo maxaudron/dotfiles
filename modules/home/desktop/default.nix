@@ -12,6 +12,7 @@
 
     ./hyprland
     ./sway
+    ./umbriel
 
     ./noctalia
     ./waybar
