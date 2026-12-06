@@ -23,7 +23,7 @@ in
           firefox.force = true;
           thunderbird.profile = "audron";
           cursors = {
-            enable = pkgs.stdenv.isLinux;
+            enable = pkgs.stdenv.hostPlatform.isLinux;
             accent = "dark";
           };
         };

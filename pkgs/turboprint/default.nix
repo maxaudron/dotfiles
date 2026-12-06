@@ -12,7 +12,7 @@
   cpio,
 
   cups,
-  libsForQt5,
+  qt5,
   gtk2,
   at-spi2-atk,
   gimp2,
@@ -93,7 +93,7 @@ stdenv.mkDerivation (finalAttrs: {
 
   nativeBuildInputs = [
     autoPatchelfHook
-    libsForQt5.wrapQtAppsHook
+    qt5.wrapQtAppsHook
     makeWrapper
     copyDesktopItems
 
@@ -101,7 +101,7 @@ stdenv.mkDerivation (finalAttrs: {
     cpio
   ];
 
-  buildInputs = with libsForQt5.qt5; [
+  buildInputs = with qt5; [
     cups
 
     qtbase

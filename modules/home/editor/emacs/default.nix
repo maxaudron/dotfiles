@@ -9,7 +9,7 @@
 with lib;
 
 let
-  emacsPackage = if pkgs.stdenv.isLinux then pkgs.emacs29 else pkgs.emacs29;
+  emacsPackage = pkgs.emacs29;
 in
 {
   options.my.editor.emacs = {
@@ -95,7 +95,7 @@ in
     };
 
     services.emacs = {
-      enable = pkgs.stdenv.isLinux;
+      enable = pkgs.stdenv.hostPlatform.isLinux;
       package = emacsPackage;
       defaultEditor = false;
     };

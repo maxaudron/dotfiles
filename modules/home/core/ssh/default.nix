@@ -33,7 +33,7 @@
       "Host *.vapor.systems" =
         let
           localDir =
-            if pkgs.stdenv.isDarwin then
+            if pkgs.stdenv.hostPlatform.isDarwin then
               "${config.home.homeDirectory}/.gnupg"
             else
               "/run/user/1000/gnupg/S.gpg-agent.extra";

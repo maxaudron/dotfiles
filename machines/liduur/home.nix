@@ -8,7 +8,7 @@
     games.enable = true;
     desktop = {
       enable = true;
-      hyprland.enable = true;
+      sway.enable = true;
     };
 
     music = {

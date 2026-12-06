@@ -42,7 +42,7 @@
     home.packages = with pkgs; [ w3m ];
 
     programs.thunderbird = {
-      enable = !pkgs.stdenv.isDarwin;
+      enable = !pkgs.stdenv.hostPlatform.isDarwin;
       package = pkgs.thunderbird;
 
       profiles = {

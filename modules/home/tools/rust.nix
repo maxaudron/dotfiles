@@ -50,7 +50,7 @@
       protocol = "sparse"
     ''
     + (
-      if pkgs.stdenv.isLinux then
+      if pkgs.stdenv.hostPlatform.isLinux then
         ''
 
           [target.x86_64-unknown-linux-gnu]

@@ -14,7 +14,7 @@
   };
 
   config = lib.mkIf config.my.progs.firefox.enable {
-    programs.chromium.enable = pkgs.stdenv.isLinux;
+    programs.chromium.enable = pkgs.stdenv.hostPlatform.isLinux;
 
     programs.firefox = {
       enable = true;

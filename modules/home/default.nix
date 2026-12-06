@@ -5,7 +5,7 @@
   ...
 }:
 let
-  linux = pkgs.stdenv.isLinux;
+  linux = pkgs.stdenv.hostPlatform.isLinux;
 in
 {
   imports = [
@@ -25,7 +25,7 @@ in
 
   home.username = config.my.user.name;
   home.homeDirectory =
-    if pkgs.stdenv.isDarwin then "/Users/${config.my.user.name}" else "/home/${config.my.user.name}";
+    if pkgs.stdenv.hostPlatform.isDarwin then "/Users/${config.my.user.name}" else "/home/${config.my.user.name}";
 
   home.packages = with pkgs; [
     nix-index

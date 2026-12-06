@@ -7,21 +7,17 @@
 
 {
   config = lib.mkIf config.my.desktop.enable {
-    my.desktop.wayprompt.enable = lib.mkDefault true;
-
     home.packages = with pkgs; [
       wl-clipboard
       grim
       slurp
       seatd
 
-      gtk-engine-murrine
-      gtk_engines
       gsettings-desktop-schemas
       lxappearance
 
       qt6.qtwayland
-      libsForQt5.qt5.qtwayland
+      qt5.qtwayland
     ];
 
     services.gnome-keyring.enable = true;
@@ -39,6 +35,11 @@
 
     xdg.configFile = {
       "uwsm/env".source = "${config.home.sessionVariablesPackage}/etc/profile.d/hm-session-vars.sh";
+    };
+
+    services.gpg-agent.pinentry = {
+      package = pkgs.pinentry-egui;
+      program = "pinentry-egui";
     };
   };
 }

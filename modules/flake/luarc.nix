@@ -15,7 +15,7 @@
           homeConfig = self.lib.mkHomeConfig "headless" system;
           luarc = pkgs.mk-luarc-json {
             plugins = homeConfig.config.programs.neovim.plugins;
-            libraries = lib.optionals pkgs.stdenv.isLinux [ "${pkgs.hyprland.dev}/share/hypr/stubs" ];
+            libraries = lib.optionals pkgs.stdenv.hostPlatform.isLinux [ "${pkgs.hyprland.dev}/share/hypr/stubs" ];
           };
 
         in

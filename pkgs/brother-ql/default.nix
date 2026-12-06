@@ -11,8 +11,8 @@
 }:
 
 buildPythonPackage {
-  pname = "brother-ql";
-  version = "1.3";
+  pname = "brother-ql-inventree";
+  version = "1.4a0";
   pyproject = true;
 
   src = fetchFromGitHub {

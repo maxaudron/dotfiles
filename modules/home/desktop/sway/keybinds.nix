@@ -6,22 +6,23 @@
 
 let
   mod = "Mod4";
+  noctalia = "exec noctalia msg panel-toggle";
 in
 {
   wayland.windowManager.sway.config = {
     keybindings = lib.mkMerge (
       [
-        {
+         {
           # Essentials
           "${mod}+Return" = "exec ghostty";
-          "${mod}+SPACE" = "exec noctalia-shell ipc call launcher toggle";
+          "${mod}+SPACE" = noctalia + " launcher";
           "${mod}+c" = "kill";
 
-          "${mod}+I" = "exec noctalia-shell ipc call controlCenter toggle";
-          "${mod}+comma" = "exec noctalia-shell ipc call settings toggle";
-          "${mod}+V" = "exec noctalia-shell ipc call launcher clipboard";
-          "${mod}+U" = "exec noctalia-shell ipc call launcher calculator";
-          "${mod}+Escape" = "exec noctalia-shell ipc call lockScreen toggle";
+          "${mod}+I" = noctalia + " control-center";
+          "${mod}+comma" = noctalia + " settings";
+          "${mod}+V" = noctalia + " clipboard";
+          "${mod}+U" = noctalia + " calculator";
+          # "${mod}+Escape" = "exec noctalia-shell ipc call lockScreen toggle";
 
           "XF86AudioLowerVolume" = "exec xdotool keydown XF86AudioLowerVolume";
           "--release --locked XF86AudioLowerVolume" = "exec xdotool keyup XF86AudioLowerVolume";

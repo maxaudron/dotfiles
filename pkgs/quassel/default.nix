@@ -74,7 +74,7 @@ stdenv.mkDerivation {
       kdePackages.qt5compat
       kdePackages.qtwebengine
     ]
-    ++ lib.optionals (!stdenv.isDarwin) [
+    ++ lib.optionals (!stdenv.hostPlatform.isDarwin) [
       libdbusmenu
       kdePackages.mlt
       kdePackages.phonon

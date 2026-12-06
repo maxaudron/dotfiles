@@ -11,7 +11,7 @@ in
       hyprland = lib.mkIf cfg.my.desktop.hyprland.enable {
         prettyName = "Hyprland";
         comment = "Hyprland compositor managed by UWSM";
-        binPath = "${cfg.wayland.windowManager.hyprland.package}/bin/Hyprland";
+        binPath = "${cfg.wayland.windowManager.hyprland.package}/bin/start-hyprland";
       };
       
       sway = lib.mkIf cfg.my.desktop.sway.enable {
