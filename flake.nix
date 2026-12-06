@@ -38,6 +38,11 @@
     umbriel.url = "github:noctalia-dev/umbriel/cachix";
     luciole.url = "github:noctalia-dev/luciole";
 
+    mangowm = {
+      url = "github:mangowm/mango";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     beets-rockbox = {
       url = "github:maxaudron/beets-rockbox";
       inputs.nixpkgs.follows = "nixpkgs";

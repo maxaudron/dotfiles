@@ -14,11 +14,11 @@ in
         binPath = "${cfg.wayland.windowManager.hyprland.package}/bin/start-hyprland";
       };
 
-      sway = lib.mkIf cfg.my.desktop.sway.enable {
-        prettyName = "sway";
-        comment = "sway compositor managed by UWSM";
-        binPath = "${cfg.wayland.windowManager.sway.package}/bin/sway";
-      };
+      # mangowm = lib.mkIf cfg.my.desktop.mangowm.enable {
+      #   prettyName = "mangowm";
+      #   comment = "Practical and Powerful wayland compositor (dwm but wayland)";
+      #   binPath = "${cfg.wayland.windowManager.mango.package}/bin/sway";
+      # };
     };
   };
 }

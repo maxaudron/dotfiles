@@ -11,6 +11,7 @@
     ./luciole.nix
 
     ./hyprland
+    ./mango
     ./sway
     ./umbriel
 

@@ -22,69 +22,69 @@ in
       enable = true;
       systemd.enable = true;
       settings = {
-        # configure noctalia here; defaults will
-        # be deep merged with these attributes.
-        bar = {
-          density = "comfortable";
-          position = "top";
-          widgets = {
-            left = [
-              {
-                id = "Clock";
-                formatHorizontal = "yyyy-MM-dd HH:mm";
-                formatVertical = "HH mm";
-                useMonospacedFont = true;
-                usePrimaryColor = true;
-              }
-              {
-                id = "MediaMini";
-                maxWidth = 450;
-              }
-            ];
-            center = [
-              {
-                id = "Workspace";
-              }
-            ];
-            right = [
-              {
-                id = "Tray";
-              }
-              {
-                id = "NotificationHistory";
-              }
-              {
-                id = "ControlCenter";
-              }
-            ];
+        shell = {
+          time_format = "{:%H:%M}";
+          date_format = "%V %Y-%m-%yd";
+
+          polkit_agent = true;
+          readline_shortcuts = true;
+
+          umbriel_overview_type_to_launch_enabled = true;
+          # launch_apps_as_systemd_services = true;
+          launch_apps_custom_command = "/run/current-system/sw/bin/uwsm app -t service -- $CMD";
+
+          mpris.blacklist = [ "firefox" ];
+
+          corner_radius_scale = 0.55;
+
+          font_family = "TX-02";
+
+          animation.enable = false;
+
+          screen_corners = {
+            enable = false;
+            size = 14;
           };
         };
-        general = {
-          # avatarImage = "/home/drfoobar/.face";
-          showScreenCorners = true;
-          radiusRatio = 0.55;
-          screenRadiusRatio = 1;
-          animationSpeed = 2;
+
+        # configure noctalia here; defaults will
+        # be deep merged with these attributes.
+        bar.default = {
+          position = "top";
+          thickness = 34;
+          background_opacity = 0.75;
+          widget_spacing = 14;
+
+          margin_ends = 0;
+          margin_edge = 0;
+          radius = 0;
+
+          start = [
+            "clock"
+            "media"
+          ];
+          center = [ "workspaces" ];
+          end = [
+            "tray"
+            "notifications"
+            "control-center"
+          ];
         };
         location = {
-          monthBeforeDay = false;
-          name = "Frankfurt, Germany";
-          showWeekNumberInCalendar = true;
+          address = "Frankfurt, Germany";
+          auto_locate = false;
         };
         wallpaper = {
-          enabled = false;
-        };
-        appLauncher = {
-          terminalCommand = "${pkgs.alacritty}/bin/alacritty -e";
-        };
-
-        ui = {
-          fontDefault = "IBM Plex Sans";
-          fontFixed = "IBM Plex Mono";
+          enabled = true;
+          fill_mode = "crop";
+          directory = "~/.dotfiles/misc/wallpaper";
         };
       };
     };
 
-    home.packages = [ package ];
+    home.packages = [
+      package
+      pkgs.uwsm
+    ];
   };
 }

@@ -10,6 +10,7 @@
       enable = true;
       sway.enable = true;
       umbriel.enable = true;
+      mango.enable = true;
     };
 
     music = {
