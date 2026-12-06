@@ -5,7 +5,7 @@
     games.enable = true;
     desktop = {
       enable = true;
-      sway.enable = true;
+      umbriel.enable = true;
     };
 
     music = {
@@ -19,5 +19,5 @@
   };
 
   home.packages = [ pkgs.displaycal ];
-  home.stateVersion = "25.05";
+  home.stateVersion = "26.11";
 }
