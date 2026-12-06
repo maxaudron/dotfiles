@@ -20,6 +20,7 @@
   };
 
   services.nfs.server.enable = true;
+  services.gvfs.enable = true;
 
   services.gnome.gnome-keyring.enable = true;
   security.pam.services.autologin.enableGnomeKeyring = true;

@@ -34,15 +34,9 @@
     catppuccin.url = "github:catppuccin/nix/main";
     textfox.url = "github:adriankarlen/textfox";
 
-    noctalia = {
-      url = "github:noctalia-dev/noctalia-shell";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
-    umbriel = {
-      url = "github:noctalia-dev/umbriel/cachix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    noctalia.url = "github:noctalia-dev/noctalia-shell";
+    umbriel.url = "github:noctalia-dev/umbriel/cachix";
+    luciole.url = "github:noctalia-dev/luciole";
 
     beets-rockbox = {
       url = "github:maxaudron/beets-rockbox";

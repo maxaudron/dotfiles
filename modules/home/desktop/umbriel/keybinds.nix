@@ -70,8 +70,8 @@
           "Mod+N" = "layout-toggle-split";
 
           # Window state and layout
-          "Mod+T" = nore "window-toggle-floating";
-          "Mod+Shift+T" = nore "window-focus-switch-floating";
+          "Mod+S" = nore "window-toggle-floating";
+          "Mod+Shift+S" = nore "window-focus-switch-floating";
           "Mod+P" = nore "window-toggle-pinned";
           "Mod+F" = nore "window-toggle-fullscreen";
           "Mod+Ctrl+F" = nore "window-toggle-maximize";

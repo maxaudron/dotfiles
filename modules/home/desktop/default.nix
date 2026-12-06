@@ -8,7 +8,7 @@
 {
   imports = [
     ./common.nix
-    ./wayprompt.nix
+    ./luciole.nix
 
     ./hyprland
     ./sway
@@ -33,5 +33,7 @@
     my.progs = {
       firefox.enable = true;
     };
+
+    my.desktop.luciole.enable = true;
   };
 }
