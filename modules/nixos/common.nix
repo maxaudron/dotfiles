@@ -70,6 +70,7 @@
 
       openssh.authorizedKeys.keys = [
         "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO2eIUtbt7RM75ThjKfUjm24QkzkzCSj7hs+GLaaxMeH"
+        "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAfxq1Oqt1kfdwBNm0/Jbbg/Tno57zFNdPAIJYwx/qqa iphone@audron.dev"
       ];
     };
   };

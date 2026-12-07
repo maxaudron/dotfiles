@@ -18,6 +18,8 @@
     "vm.swappiness" = 10;
   };
 
+  boot.kernelPackages = pkgs.linuxPackages_xanmod;
+
   powerManagement.cpuFreqGovernor = "ondemand";
 
   services.xserver.videoDrivers = [ "amdgpu" ];
