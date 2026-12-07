@@ -11,6 +11,8 @@
   };
 
   config = lib.mkIf config.my.tools.printing.enable {
+    my.tools.spacenav.enable = true;
+
     home.packages = with pkgs; [
       unstable.prusa-slicer
       # prusa-slicer-3

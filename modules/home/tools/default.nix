@@ -10,6 +10,7 @@ with lib;
     ./3d_printing.nix
     ./kubernetes.nix
     ./embedded.nix
+    ./spacenav.nix
     ./golang.nix
     ./labels.nix
     ./latex.nix

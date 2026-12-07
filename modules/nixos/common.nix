@@ -13,7 +13,7 @@
 
   # List packages installed in system profile. To search, run:
   # $ nix search wget
-  environment.systemPackages = [ ];
+  environment.systemPackages = with pkgs; [ spnavcfg ];
 
   services.printing = {
     enable = true;
@@ -172,4 +172,6 @@
     enable = true;
     enable32Bit = true;
   };
+
+  hardware.spacenavd.enable = true;
 }

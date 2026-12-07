@@ -1,16 +1,6 @@
 self: super:
 
 {
-  ansible-run = super.callPackage ./ansible-run { };
-  bootstrap = super.callPackage ./bootstrap { };
-  aws-adfs = super.python3Packages.callPackage ./aws-adfs { };
-  kubectl-arda = super.callPackage ./kubectl-arda { };
-
-  kubectx = super.callPackage ./kubectx { };
-  kubectl-rancher = super.callPackage ./kubectl-rancher { };
-  kubectl-ssh = super.callPackage ./kubectl-ssh { };
-  kubectl-netshoot = super.callPackage ./kubectl-netshoot { };
-
   teamspeak3 = super.qt5.callPackage ./teamspeak3 { };
 
   # quasselClient = super.qt6.callPackage ./quassel {
@@ -25,10 +15,7 @@ self: super:
   spleen = super.callPackage ./spleen { };
   gpsmaster = super.callPackage ./gpsmaster { };
 
-  serena = super.python3Packages.callPackage ./serena { };
   brother-ql = super.python314Packages.callPackage ./brother-ql { };
-
-  mcp-hub = super.callPackage ./mcp-hub { };
 
   llm-usage = super.callPackage ./llm-usage { };
   redmine-tui = super.callPackage ./redmine-tui { };
@@ -47,4 +34,6 @@ self: super:
   turboprint-cups-driver = super.callPackage ./turboprint/cups-driver.nix {
     turboprint = self.turboprint;
   };
+
+  spacenav-ws = super.python3Packages.callPackage ./spacenav-ws { };
 }

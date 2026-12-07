@@ -79,6 +79,9 @@
 
     # Wacom tablet
     SUBSYSTEM=="hidraw", ATTRS{idVendor}=="056a", ATTRS{idProduct}=="0303", GROUP="input", MODE="0660"
+
+    # spacenav
+    KERNEL=="hidraw*", ATTRS{idVendor}=="256f", ATTRS{idProduct}=="c652", GROUP="input", MODE="0660"
   '';
 
 }

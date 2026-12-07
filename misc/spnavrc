@@ -1,0 +1,7 @@
+sensitivity = 0.800
+invert-trans = xy
+
+axismap1 = 2
+axismap2 = 1
+
+repeat-interval = -1
