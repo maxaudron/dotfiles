@@ -1,4 +1,5 @@
 {
+  lib,
   pkgs,
   nixpkgs,
   nixpkgs-unstable,
@@ -83,9 +84,9 @@
     ];
 
     optimise.automatic = true;
-    gc = {
+    gc = lib.mkIf pkgs.stdenv.hostPlatform.isLinux {
       automatic = true;
-      dates = "weekly";
+      interval = "weekly";
       persistent = true;
       options = "--delete-older-than 30d";
     };

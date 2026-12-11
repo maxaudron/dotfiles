@@ -1002,11 +1002,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796123252,
-        "narHash": "sha256-2fCJlfvyhw/GwirZkWToSttscoVnlDRafSj+AO7p1PE=",
+        "lastModified": 1796977018,
+        "narHash": "sha256-SK/uzyNvUnJPUk7FjE7mWYNxYudFw0ba1UDpIBbtKK8=",
         "ref": "refs/heads/main",
-        "rev": "0fe6c7b27afebc5ec0ea0a6a8b15f488e0b5f102",
-        "revCount": 5,
+        "rev": "4214d1f24047191f0205f62ba27e748613fe09d4",
+        "revCount": 9,
         "type": "git",
         "url": "ssh://git@git.eu.clara.net/de-iat/nix.git"
       },
